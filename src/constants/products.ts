@@ -1,6 +1,6 @@
 import { Product } from '@/types'
 
-export const PRODUCTS: Product[] = [
+export const INITIAL_PRODUCTS: Product[] = [
   {
     id: 'p-001',
     name: 'Arc Ultra Headphones',

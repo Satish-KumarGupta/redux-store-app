@@ -6,7 +6,7 @@ export const DUMMY_USERS: User[] = [
     name: 'Arjun Mehta',
     email: 'arjun@example.com',
     avatar: 'https://api.dicebear.com/8.x/avataaars/svg?seed=arjun',
-    role: 'admin',
+    role: 'master-admin',
     createdAt: '2023-01-15T08:30:00Z',
   },
   {

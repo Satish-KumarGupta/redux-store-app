@@ -4,15 +4,16 @@ import authReducer from "./slices/authSlice";
 import cartReducer from "./slices/cartSlice";
 import productsReducer from "./slices/productsSlice";
 import uiReducer from "./slices/uiSlice";
-import ordersSlice from "./slices/ordersSlice";
-
+import ordersReducer from "./slices/ordersSlice";
+import adminReducer from "./slices/adminSlice";
 export const store = configureStore({
   reducer: {
     auth: authReducer,
     cart: cartReducer,
     products: productsReducer,
     ui: uiReducer,
-    orders: ordersSlice,
+    orders: ordersReducer,
+    admin:    adminReducer,
   },
   middleware: (getDefault) => getDefault({ serializableCheck: false }),
 });
