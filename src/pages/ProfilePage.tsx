@@ -507,7 +507,7 @@ export const ProfilePage: React.FC = () => {
                 <button
                   className={`px-2.5 py-1 rounded-full text-xs font-mono font-bold capitalize
                   ${
-                    user.role === "admin"
+                    user.role === "master-admin" || user.role === "admin"
                       ? STATUS_STYLES.shipped
                       : STATUS_STYLES.delivered
                   }
@@ -520,7 +520,7 @@ export const ProfilePage: React.FC = () => {
               <span
                 className={`px-2.5 py-1 rounded-full text-xs font-mono font-bold capitalize
                 ${
-                  user.role === "admin"
+                  user.role === "master-admin" || user.role === "admin"
                     ? STATUS_STYLES.shipped
                     : STATUS_STYLES.delivered
                 }`}
